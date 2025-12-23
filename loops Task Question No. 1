@@ -1,0 +1,8 @@
+#Question No.1
+text=input('Enter a word or sentence:').lower()
+vowels=set()
+for char in text:
+    if char in 'aeiou':
+        vowels.add(char)
+        print('Unique vowels found:', vowels)
+        print('Total unique vowels:', len(vowels))

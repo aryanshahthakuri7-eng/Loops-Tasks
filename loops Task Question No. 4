@@ -1,0 +1,8 @@
+num_items = int(input("Enter the number of items purchased: "))
+prices = []
+for i in range(1, num_items + 1):
+    price = float(input(f"Enter price of item {i}: "))
+    prices.append(price)
+total_cost = sum(prices)
+print("Prices entered:", prices)
+print("Total cost of all items:", total_cost)
